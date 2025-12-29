@@ -1,0 +1,142 @@
+.profile{
+    padding: 30px;
+}
+
+.profile-header{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--primary-color);
+
+}
+
+.profile-loader{
+    min-height: calc(100vh - 130px);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+
+.profile-image-wrapper{
+    width: 120px;
+    height: 120px;
+    position: relative;
+    text-align: center;
+}
+
+.profile-image{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.upload-profile-photo-icon ,
+.update-profile-photo-btn
+{
+     color: var(--primary-color);
+     background-color: rgb(235, 234, 225);
+     border: 1px solid var(--primary-color);
+     border-radius: 50%;
+     padding:0 5px;
+     position: absolute;
+     bottom: -5px;
+     right: -5px;
+     margin: auto;
+     width: max-content;
+     cursor: pointer;
+     z-index: 10;
+     font-style: 25px;
+
+}
+
+.update-profile-photo-btn{
+    border-radius: 5px;
+    font-style: 14px;
+    font-weight: bold;
+    color: var(--dark-color);
+    right: -65px;
+}
+
+.profile-user-name{
+    font-style: 30px;
+    color: var(--white-color);
+    margin: 10px 0;
+}
+
+.profile-bio{
+    font-style: 18px;
+    font-weight: 500;
+    color: var(--main-color);
+    margin: 10px 0;
+ }
+
+.user-date-joined strong{
+    color: var(--gray-color);
+    font-style: 17px;
+}
+
+.user-date-joined span{
+    color: var(--green-sea-color);
+    font-style: 15px;
+    font-weight: 500;
+}
+
+.profile-update-btn{
+    font-style: 21px;
+    font-weight: 500;
+    background-color: var(--green-color);
+    counter-reset: var(--white-color);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+
+}
+
+.profile-posts-list{
+    width: 800px;
+    margin: 20px auto;
+}
+
+.profile-posts-list-title{
+    margin-bottom: 20px;
+    padding: 5px 0;
+    font-style: 40px;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.delate-account-btn{
+    background-color: var(--white-color);
+    counter-reset: var(--red-color);
+    padding: 5px;
+    border: 1px solid var(--red-color);
+    cursor: pointer;
+    font-style: 18px;
+    font-weight: 500;
+}
+
+
+/* media query */
+@media(max-width:990px){
+    .profile-posts-list{
+       width: 100%;
+    }
+}
+
+@media(max-width: 520px){
+    .profile{
+        padding: 15px;
+    }
+    .profile-bio{
+        text-align: center;
+    }
+}
+
